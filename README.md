@@ -4,7 +4,7 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights)
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Prannav-7&theme=tokyonight&no-frame=true&margin-w=10)
+[GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Prannav-7&theme=tokyonight&no-frame=true&margin-w=10)
 
 ---
 
