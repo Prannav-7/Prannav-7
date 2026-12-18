@@ -4,7 +4,7 @@
 
 ### 📊 Aspiring Data Analyst | 📈 Business Intelligence | 🐍 Python Enthusiast
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights](https://readme-typing-svg.herokuapp.com?font=Poppins\&size=26\&duration=3000\&color=00BFFF\&center=true\&vCenter=true\&width=750\&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights)"/>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights](https://readme-typing-svg.herokuapp.com?font=Poppins\&size=26\&duration=3000\&color=00BFFF\&center=true\&vCenter=true\&width=750\&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights)" />
 
 \<img src="[https://github-profile-trophy.vercel.app/?username=Prannav-7&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10](https://github-profile-trophy.vercel.app/?username=Prannav-7\&theme=tokyonight\&no-frame=true\&margin-w=10\&margin-h=10)" />
 
@@ -14,7 +14,7 @@
 
 # 👨‍💻 About Me
 
-\<img align="right" width="330" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
+\<img align="right" width="320" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
 
 🎓 B.Sc. Software Systems Graduate – Kongu Engineering College
 
@@ -32,6 +32,8 @@
 
 💡 Passionate about transforming raw data into meaningful business insights.
 
+\<br clear="right"/>
+
 ---
 
 # 🛠 Tech Stack
@@ -39,39 +41,39 @@
 ### 📊 Data Analytics & Visualization
 
 \<p>
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Power_Query-5E5E5E?style=for-the-badge](https://img.shields.io/badge/Power_Query-5E5E5E?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Power_Query-5E5E5E?style=for-the-badge](https://img.shields.io/badge/Power_Query-5E5E5E?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/DAX-7B68EE?style=for-the-badge](https://img.shields.io/badge/DAX-7B68EE?style=for-the-badge)" />
 \</p>
 
 ### 🐍 Programming Languages
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)"/>
+\<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)" />
 \</p>
 
 ### 🗄️ Database & Data Processing
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
 \</p>
 
 ### 📈 Analytics Concepts
 
 \<p>
-\<img src="[https://img.shields.io/badge/Data_Cleaning-008080?style=for-the-badge](https://img.shields.io/badge/Data_Cleaning-008080?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/EDA-4169E1?style=for-the-badge](https://img.shields.io/badge/EDA-4169E1?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Data_Visualization-FF8C00?style=for-the-badge](https://img.shields.io/badge/Data_Visualization-FF8C00?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/DAX-7B68EE?style=for-the-badge](https://img.shields.io/badge/DAX-7B68EE?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/KPI_Reporting-228B22?style=for-the-badge](https://img.shields.io/badge/KPI_Reporting-228B22?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Data_Cleaning-008080?style=for-the-badge](https://img.shields.io/badge/Data_Cleaning-008080?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/EDA-4169E1?style=for-the-badge](https://img.shields.io/badge/EDA-4169E1?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Data_Visualization-FF8C00?style=for-the-badge](https://img.shields.io/badge/Data_Visualization-FF8C00?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/KPI_Reporting-228B22?style=for-the-badge](https://img.shields.io/badge/KPI_Reporting-228B22?style=for-the-badge)" />
 \</p>
 
 ### 💻 Tools & Platforms
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,azure,figma](https://skillicons.dev/icons?i=git,github,vscode,azure,figma)"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,azure,figma](https://skillicons.dev/icons?i=git,github,vscode,azure,figma)" />
 \</p>
 
 ---
@@ -80,11 +82,13 @@
 
 \<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Prannav-7&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Prannav-7\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Prannav-7&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Prannav-7\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
 
-\<img height="180" src="[https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7\&theme=tokyonight\&hide_border=true)"/>
+\<img height="180" src="[https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7\&theme=tokyonight\&hide_border=true)" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+\<br/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
 \</div>
 
@@ -108,7 +112,7 @@
 
 ---
 
-## 📈 2. Exploratory Data Analysis (EDA)
+## 📈 2. Python Exploratory Data Analysis
 
 **Tools:** Python • Pandas • NumPy • Matplotlib
 
@@ -144,10 +148,13 @@
 
 **Technologies:** React.js • Firebase • Node.js • MongoDB
 
-- Built responsive web applications.
-- Integrated REST APIs and databases.
-- Developed authentication and admin dashboards.
-- Worked with real-time data and application workflows.
+✔ Built responsive web applications.
+
+✔ Integrated REST APIs and databases.
+
+✔ Developed authentication and admin dashboards.
+
+✔ Worked with real-time data and application workflows.
 
 *Combining development knowledge with analytical thinking to solve business problems.*
 
@@ -210,13 +217,13 @@
 
 \<p align="left">
 
-\<a href="mailto\:prannav2511\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+\<a href="mailto\:prannav2511\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-\<a href="[https://linkedin.com/in/prannav-p-73a252313](https://linkedin.com/in/prannav-p-73a252313)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+\<a href="[https://linkedin.com/in/prannav-p-73a252313](https://linkedin.com/in/prannav-p-73a252313)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-\<a href="[https://github.com/Prannav-7](https://github.com/Prannav-7)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/Prannav-7](https://github.com/Prannav-7)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<a href="[https://prannav-portfolio.vercel.app](https://prannav-portfolio.vercel.app)"> \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
+\<a href="[https://prannav-portfolio.vercel.app](https://prannav-portfolio.vercel.app)"> \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
 
 \</p>
 
@@ -226,6 +233,6 @@
 
 ### 📊 Turning Data Into Insights, One Dashboard at a Time!
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4facfe,100:00f2fe\&height=120\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4facfe,100:00f2fe\&height=120\&section=footer)" />
 
 \</div>
