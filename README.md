@@ -1,241 +1,231 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # 👋 Hi, I'm PRANNAV P
 
-### 💻 B.Sc. Software Systems Student | 🚀 Full-Stack Developer | 🤖 AI Enthusiast
+### 📊 Aspiring Data Analyst | 📈 Business Intelligence | 🐍 Python Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=00BFFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+Developer;AI+Enthusiast;UI%2FUX+Designer;Always+Learning+New+Technologies"/>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights](https://readme-typing-svg.herokuapp.com?font=Poppins\&size=26\&duration=3000\&color=00BFFF\&center=true\&vCenter=true\&width=750\&lines=Aspiring+Data+Analyst;Power+BI+Dashboard+Developer;SQL+%7C+Python+%7C+Excel;Data+Visualization+Enthusiast;Turning+Data+Into+Insights)"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Prannav-7&theme=radical&no-frame=true&margin-w=10&margin-h=10" />
+\<img src="[https://github-profile-trophy.vercel.app/?username=Prannav-7&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10](https://github-profile-trophy.vercel.app/?username=Prannav-7\&theme=tokyonight\&no-frame=true\&margin-w=10\&margin-h=10)" />
 
-</div>
+\</div>
 
 ---
 
 # 👨‍💻 About Me
 
-<img align="right" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+\<img align="right" width="330" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
 
-🎓 B.Sc Software Systems Student
+🎓 B.Sc. Software Systems Graduate – Kongu Engineering College
 
-💻 Passionate Full-Stack Developer
+📊 Aspiring Data Analyst passionate about data-driven insights.
 
-🤖 Interested in Artificial Intelligence
+📈 Interested in Business Intelligence and Data Visualization.
 
-🎨 UI/UX Designer
+🐍 Learning Python for Data Analysis and Automation.
 
-☁ Microsoft Azure AI-102 Certified
+🗄️ Exploring SQL for data extraction and manipulation.
 
-🚀 Love building scalable web applications
+📊 Building interactive dashboards using Power BI.
 
-📚 Always learning new technologies
+☁ Microsoft Azure AI-102 Certified.
+
+💡 Passionate about transforming raw data into meaningful business insights.
 
 ---
 
 # 🛠 Tech Stack
 
-### Programming Languages
+### 📊 Data Analytics & Visualization
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,mysql"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Power_Query-5E5E5E?style=for-the-badge](https://img.shields.io/badge/Power_Query-5E5E5E?style=for-the-badge)"/>
+\</p>
 
-### Frontend
+### 🐍 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,figma"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)"/>
+\</p>
 
-### Backend & Database
+### 🗄️ Database & Data Processing
 
-<p>
-<img src="https://skillicons.dev/icons?i=firebase,nodejs"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\</p>
 
-### Cloud & Tools
+### 📈 Analytics Concepts
 
-<p>
-<img src="https://skillicons.dev/icons?i=azure,git,github,vercel,vscode"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Data_Cleaning-008080?style=for-the-badge](https://img.shields.io/badge/Data_Cleaning-008080?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/EDA-4169E1?style=for-the-badge](https://img.shields.io/badge/EDA-4169E1?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Data_Visualization-FF8C00?style=for-the-badge](https://img.shields.io/badge/Data_Visualization-FF8C00?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/DAX-7B68EE?style=for-the-badge](https://img.shields.io/badge/DAX-7B68EE?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/KPI_Reporting-228B22?style=for-the-badge](https://img.shields.io/badge/KPI_Reporting-228B22?style=for-the-badge)"/>
+\</p>
 
----
+### 💻 Tools & Platforms
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Prannav-7&show_icons=true&theme=tokyonight"/>
-
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🛒 FreshFlow
-
-**Tech Stack**
-
-React.js • Firebase • Firestore • Authentication • Vercel
-
-✔ Secure Authentication
-
-✔ Real-time Shopping Cart
-
-✔ Order Management
-
-✔ Admin Dashboard
-
-✔ Responsive Design
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,azure,figma](https://skillicons.dev/icons?i=git,github,vscode,azure,figma)"/>
+\</p>
 
 ---
 
-## 🤖 ElectroStore
+# 📊 GitHub Statistics
 
-React.js • REST API • AI Chatbot
+\<div align="center">
 
-✔ AI Shopping Assistant
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Prannav-7&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Prannav-7\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
 
-✔ Payment Gateway
+\<img height="180" src="[https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7\&theme=tokyonight\&hide_border=true)"/>
 
-✔ Wishlist
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-✔ Cart
-
-✔ Responsive UI
+\</div>
 
 ---
 
-## 🎙 Tamil Speech-to-Text
+# 🚀 Featured Data Analytics Projects
 
-React.js • HTML • CSS
+## 📊 1. Retail Sales Analysis Dashboard
 
-🏆 2nd Prize – Tamil Mandram Hackathon
+**Tools:** Power BI • Power Query • DAX • Excel
 
----
+✔ Developed an interactive retail sales dashboard.
 
-## 🗳 Online Voting System
+✔ Cleaned and transformed data using Power Query.
 
-✔ Role-based Authentication
+✔ Created DAX measures for key performance indicators.
 
-✔ Mobile Friendly
+✔ Analyzed sales, orders, customers, and product categories.
 
-✔ Admin Dashboard
-
-✔ Secure Voting
+✔ Designed interactive KPI cards and visualizations.
 
 ---
 
-# 💼 Internship Experience
+## 📈 2. Exploratory Data Analysis (EDA)
 
-## 💻 CodSoft — Web Development
+**Tools:** Python • Pandas • NumPy • Matplotlib
 
-📅 June 2024 – July 2024
+✔ Performed data cleaning and preprocessing.
 
-- Portfolio Website
-- Landing Page
-- Calculator
-- Responsive Websites
+✔ Explored datasets to identify patterns and trends.
 
----
+✔ Analyzed missing values and data distributions.
 
-## 🎨 CodSoft — UI/UX Design
-
-📅 August 2024 – September 2024
-
-- Mobile UI
-- Web UI
-- High Fidelity Prototype
-- Figma
+✔ Created visualizations to communicate insights.
 
 ---
 
-# 🤖 AI Project
+## 🗄️ 3. SQL Data Analysis
 
-## Sentiment Analysis using NLP
+**Tools:** MySQL • SQL
 
-<p>
+✔ Data extraction using SELECT queries.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
+✔ Filtering and sorting records.
 
-<img src="https://img.shields.io/badge/BERT-orange?style=for-the-badge"/>
+✔ Aggregate functions and GROUP BY.
 
-<img src="https://img.shields.io/badge/LSTM-green?style=for-the-badge"/>
+✔ Joins and subqueries.
 
-</p>
+✔ Business-oriented data analysis queries.
+
+---
+
+# 💼 Development Experience
+
+### 💻 Full-Stack Development Background
+
+**Technologies:** React.js • Firebase • Node.js • MongoDB
+
+- Built responsive web applications.
+- Integrated REST APIs and databases.
+- Developed authentication and admin dashboards.
+- Worked with real-time data and application workflows.
+
+*Combining development knowledge with analytical thinking to solve business problems.*
 
 ---
 
 # 🏆 Achievements
 
-🥇 Xackathon Winner (₹15,000)
+🥇 Xackathon Winner – AI Travel Assistant (₹15,000)
 
-🥈 Tamil Mandram Hackathon
+🥈 Tamil Mandram Hackathon – Tamil Speech-to-Text
 
-🥉 Academic Excellence Award
+🥉 Academic Excellence Award – ₹17,500 Merit Grant
 
-📄 Technical Paper Presentation
+📄 1st Prize – Department-Level Symposium Paper Presentation (Churn Prediction)
 
 ---
 
 # 📜 Certifications
 
-🏅 Microsoft Azure AI Engineer Associate (AI-102)
+🏅 Microsoft Azure AI Engineer Associate – AI-102
 
-🏅 Cisco Python Essentials
+🏅 Python Essentials – Cisco Networking Academy
 
 🏅 Robotics Fundamentals
 
+🏅 Data Analytics Course Completion
+
 ---
 
-# ❤️ Interests
+# 📚 Currently Learning
 
-💻 Full Stack Development
+- Advanced SQL and Query Optimization
+- Python for Data Analytics
+- Power BI and DAX
+- Advanced Excel
+- Exploratory Data Analysis (EDA)
+- Business Intelligence and Reporting
 
-🤖 Artificial Intelligence
+---
 
-📊 Machine Learning
+# ❤️ Areas of Interest
 
-🎨 UI/UX Design
+📊 Data Analytics
 
-☁ Cloud Computing
+📈 Business Intelligence
 
-📈 Data Analytics
+📉 Data Visualization
+
+🐍 Python Programming
+
+🗄️ SQL & Database Management
+
+📊 Business Reporting
+
+🤖 AI & Data-Driven Solutions
 
 ---
 
 # 📫 Connect With Me
 
-<p>
+\<p align="left">
 
-<a href="mailto:prannav2511@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<a href="mailto\:prannav2511\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-<a href="https://linkedin.com/in/prannav-p-73a252313">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
+\<a href="[https://linkedin.com/in/prannav-p-73a252313](https://linkedin.com/in/prannav-p-73a252313)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<a href="https://github.com/Prannav-7">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+\<a href="[https://github.com/Prannav-7](https://github.com/Prannav-7)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<a href="https://prannav-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
+\<a href="[https://prannav-portfolio.vercel.app](https://prannav-portfolio.vercel.app)"> \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
 
-</p>
+\</p>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### ⭐ Code with passion, build with purpose, and keep learning every day.
+### 📊 Turning Data Into Insights, One Dashboard at a Time!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=120&section=footer"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4facfe,100:00f2fe\&height=120\&section=footer)"/>
 
-</div>
+\</div>
