@@ -74,7 +74,6 @@ Interested in exploratory data analysis, identifying trends, KPI reporting and g
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Prannav-7&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prannav-7&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
